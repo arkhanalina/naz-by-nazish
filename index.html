@@ -328,162 +328,183 @@
     <section id="portfolio" class="page-view">
       <div class="section">
         <div class="container">
-          <div style="text-align: center; margin-bottom: 3rem;">
-            <div class="eyebrow" style="justify-content: center;" data-i18n="portfolio_eyebrow">SELECTED WORKS</div>
-            <h1 class="section-title" data-i18n="portfolio_title">Architectural & Interior Portfolio</h1>
-            <p class="section-subtitle" style="margin-left: auto; margin-right: auto;" data-i18n="portfolio_subtitle">
-              Curated private residences, luxury penthouses, and bespoke commercial spaces designed across Dubai and the UAE.
+          <div class="portfolio-header">
+            <div class="eyebrow" data-i18n="portfolio_eyebrow">PORTFOLIO MONOGRAPH</div>
+            <h1 class="section-title" data-i18n="portfolio_title">Architectural Portfolio</h1>
+            <p class="section-subtitle" data-i18n="portfolio_subtitle">
+              A curated architectural monograph showcasing commercial, hospitality, residential, and interior commissions by Ar. Alina Nazish.
             </p>
           </div>
 
-          <!-- Filter Tabs Bar -->
-          <div class="portfolio-filter-bar">
-            <button class="filter-btn active" data-filter="all" data-i18n="filter_all">All Projects</button>
-            <button class="filter-btn" data-filter="residential" data-i18n="filter_residential">1. Residential Architecture</button>
-            <button class="filter-btn" data-filter="commercial" data-i18n="filter_commercial">2. Commercial & Hospitality</button>
-          </div>
-
-          <!-- Portfolio Grid -->
-          <div class="portfolio-grid">
-            <!-- Residential Item 1 -->
-            <div class="glass-card portfolio-card" data-item-key="port_1" data-category="residential" data-outcome="4,200 sq.ft • Spatial Planning" data-desc="Complete architectural interior restructuring, bespoke fluted millwork, and panoramic daylight framing overlooking Downtown Dubai.">
-              <div class="portfolio-image-wrapper">
-                <span class="portfolio-category-badge" data-i18n="badge_residential">Residential</span>
-                <img src="public/assets/residential-1.jpg" alt="The Horizon Penthouse">
-              </div>
-              <div class="portfolio-content">
-                <h3 class="portfolio-card-title" data-i18n="port_1_title">The Horizon Penthouse</h3>
-                <div class="portfolio-card-meta">
-                  <span style="color: var(--gold-dark); font-weight: 600;" data-i18n="port_1_outcome">4,200 sq.ft • Spatial Planning</span>
+          <div class="monograph-shell" id="portfolioMonograph" data-mode="scroll" data-total-pages="42" data-pages-base="public/assets/portfolio">
+            <!-- Reader Toolbar -->
+            <div class="monograph-toolbar" role="toolbar" aria-label="Portfolio monograph controls">
+              <div class="monograph-toolbar-group">
+                <div class="monograph-mode-switch" role="group" aria-label="View mode">
+                  <button type="button" class="monograph-mode-btn active" data-mono-mode="scroll" aria-pressed="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="4" y="3" width="16" height="7" rx="1.5"></rect>
+                      <rect x="4" y="14" width="16" height="7" rx="1.5"></rect>
+                    </svg>
+                    <span data-i18n="mono_view_scroll">Lookbook</span>
+                  </button>
+                  <button type="button" class="monograph-mode-btn" data-mono-mode="deck" aria-pressed="false">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                      <line x1="9" y1="5" x2="9" y2="19"></line>
+                    </svg>
+                    <span data-i18n="mono_view_deck">Page View</span>
+                  </button>
                 </div>
+              </div>
+
+              <div class="monograph-toolbar-group">
+                <div class="monograph-counter" aria-live="polite">
+                  <span id="monoCurrentPage">01</span>
+                  <span class="monograph-counter-sep">/</span>
+                  <span class="monograph-counter-total" id="monoTotalPages">42</span>
+                </div>
+              </div>
+
+              <div class="monograph-toolbar-group">
+                <button type="button" class="monograph-action-btn" id="monoIndexToggle" aria-expanded="false" aria-controls="monoIndexPanel">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                    <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                    <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                    <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                  </svg>
+                  <span class="monograph-btn-text" data-i18n="mono_index_btn">Index</span>
+                </button>
+                <button type="button" class="monograph-action-btn icon-only" id="monoExpandCurrent" aria-label="Open current sheet in full view">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <polyline points="9 21 3 21 3 15"></polyline>
+                    <line x1="21" y1="3" x2="14" y2="10"></line>
+                    <line x1="3" y1="21" x2="10" y2="14"></line>
+                  </svg>
+                </button>
+              </div>
+
+              <div class="monograph-progress-track" aria-hidden="true">
+                <div class="monograph-progress-fill" id="monoProgressFill"></div>
               </div>
             </div>
 
-            <!-- Residential Item 2 -->
-            <div class="glass-card portfolio-card" data-item-key="port_2" data-category="residential" data-outcome="6,800 sq.ft • Waterfront Villa" data-desc="Architectural interior design emphasizing organic curves, natural travertine stone, and fluid indoor-outdoor coastal living.">
-              <div class="portfolio-image-wrapper">
-                <span class="portfolio-category-badge" data-i18n="badge_residential">Residential</span>
-                <img src="public/assets/residential-2.jpg" alt="Villa Seraphina">
+            <!-- Collapsible Thumbnail Index -->
+            <div class="monograph-index-panel" id="monoIndexPanel" aria-label="Portfolio page index">
+              <div class="monograph-index-header">
+                <h2 class="monograph-index-title" data-i18n="mono_index_title">Portfolio Index — 42 Sheets</h2>
+                <button type="button" class="monograph-action-btn icon-only" id="monoIndexClose" aria-label="Close page index">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                  </svg>
+                </button>
               </div>
-              <div class="portfolio-content">
-                <h3 class="portfolio-card-title" data-i18n="port_2_title">Villa Seraphina</h3>
-                <div class="portfolio-card-meta">
-                  <span style="color: var(--gold-dark); font-weight: 600;" data-i18n="port_2_outcome">6,800 sq.ft • Waterfront Villa</span>
-                </div>
-              </div>
+              <div class="monograph-index-grid" id="monoIndexGrid"></div>
             </div>
 
-            <!-- Residential Item 3 -->
-            <div class="glass-card portfolio-card" data-item-key="port_3" data-category="residential" data-outcome="2,100 sq.ft • High-Rise Living" data-desc="Spatial optimization and monolithic joinery creating a serene, light-filled urban sanctuary high above the marina.">
-              <div class="portfolio-image-wrapper">
-                <span class="portfolio-category-badge" data-i18n="badge_residential">Residential</span>
-                <img src="public/assets/residential-3.jpg" alt="The Minimalist Suite">
+            <!-- Continuous Editorial Lookbook Feed -->
+            <div class="monograph-scroll-feed" id="monoScrollFeed" aria-label="Portfolio sheets"></div>
+
+            <!-- Focused Single-Sheet Slide Deck -->
+            <div class="monograph-deck" id="monoDeck" aria-label="Page by page portfolio viewer">
+              <div class="monograph-deck-stage">
+                <button type="button" class="monograph-deck-arrow prev" id="monoDeckPrev" aria-label="Previous sheet">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                  </svg>
+                </button>
+
+                <article class="monograph-sheet">
+                  <div class="monograph-sheet-frame" id="monoDeckFrame" role="button" tabindex="0" aria-label="Zoom portfolio sheet">
+                    <img id="monoDeckImage" src="public/assets/portfolio/page-01.webp" width="1800" height="1273" alt="naz by nazish architectural portfolio — sheet 1 of 42" decoding="async" />
+                  </div>
+                  <div class="monograph-sheet-meta">
+                    <span class="monograph-sheet-label" id="monoDeckLabel">Sheet 01 / 42</span>
+                    <button type="button" class="monograph-expand-btn" id="monoDeckZoomBtn">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="11" cy="11" r="7"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        <line x1="11" y1="8" x2="11" y2="14"></line>
+                        <line x1="8" y1="11" x2="14" y2="11"></line>
+                      </svg>
+                      <span data-i18n="mono_expand">Inspect</span>
+                    </button>
+                  </div>
+                </article>
+
+                <button type="button" class="monograph-deck-arrow next" id="monoDeckNext" aria-label="Next sheet">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                  </svg>
+                </button>
               </div>
-              <div class="portfolio-content">
-                <h3 class="portfolio-card-title" data-i18n="port_3_title">The Minimalist Suite</h3>
-                <div class="portfolio-card-meta">
-                  <span style="color: var(--gold-dark); font-weight: 600;" data-i18n="port_3_outcome">2,100 sq.ft • High-Rise Living</span>
-                </div>
+
+              <div class="monograph-deck-controls">
+                <span class="monograph-counter-total" style="font-size: 0.78rem; font-weight: 600;">01</span>
+                <input type="range" class="monograph-scrubber" id="monoScrubber" min="1" max="42" value="1" aria-label="Jump to portfolio sheet" />
+                <span class="monograph-counter-total" style="font-size: 0.78rem; font-weight: 600;">42</span>
               </div>
+
+              <div class="monograph-filmstrip" id="monoFilmstrip" aria-label="Quick page navigation thumbnails"></div>
+              <p class="monograph-hint" data-i18n="mono_hint_deck">Use arrow keys or swipe to turn pages • Click any sheet to zoom in</p>
             </div>
 
-            <!-- Residential Item 4 -->
-            <div class="glass-card portfolio-card" data-item-key="port_4" data-category="residential" data-outcome="1,850 sq.ft • Master Suite & Study" data-desc="Architectural renovation featuring bespoke acoustic oak paneling, integrated desk joinery, and tailored mood lighting.">
-              <div class="portfolio-image-wrapper">
-                <span class="portfolio-category-badge" data-i18n="badge_residential">Residential</span>
-                <img src="public/assets/residential-4.jpg" alt="The Executive Residence">
-              </div>
-              <div class="portfolio-content">
-                <h3 class="portfolio-card-title" data-i18n="port_4_title">The Executive Residence</h3>
-                <div class="portfolio-card-meta">
-                  <span style="color: var(--gold-dark); font-weight: 600;" data-i18n="port_4_outcome">1,850 sq.ft • Master Suite & Study</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Commercial Item 1 -->
-            <div class="glass-card portfolio-card" data-item-key="port_5" data-category="commercial" data-outcome="1,600 sq.ft • Artisanal Bakery" data-desc="Concept architecture, bespoke curved terrazzo display counters, and warm ambient illumination for an artisanal bakery.">
-              <div class="portfolio-image-wrapper">
-                <span class="portfolio-category-badge" data-i18n="badge_commercial">Commercial</span>
-                <img src="public/assets/Bakery-1.jpg" alt="Artisan Crust Atelier">
-              </div>
-              <div class="portfolio-content">
-                <h3 class="portfolio-card-title" data-i18n="port_5_title">Artisan Crust Atelier</h3>
-                <div class="portfolio-card-meta">
-                  <span style="color: var(--gold-dark); font-weight: 600;" data-i18n="port_5_outcome">1,600 sq.ft • Artisanal Bakery</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Commercial Item 2 -->
-            <div class="glass-card portfolio-card" data-item-key="port_6" data-category="commercial" data-outcome="1,950 sq.ft • Gourmet Bakery" data-desc="Refined customer circulation, micro-cement finishes, and ergonomic display architecture showcasing handcrafted baked goods.">
-              <div class="portfolio-image-wrapper">
-                <span class="portfolio-category-badge" data-i18n="badge_commercial">Commercial</span>
-                <img src="public/assets/Bakery-2.jpg" alt="Le Pain Doré Boulangerie">
-              </div>
-              <div class="portfolio-content">
-                <h3 class="portfolio-card-title" data-i18n="port_6_title">Le Pain Doré Boulangerie</h3>
-                <div class="portfolio-card-meta">
-                  <span style="color: var(--gold-dark); font-weight: 600;" data-i18n="port_6_outcome">1,950 sq.ft • Gourmet Bakery</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Commercial Item 3 -->
-            <div class="glass-card portfolio-card" data-item-key="port_7" data-category="commercial" data-outcome="2,400 sq.ft • Specialty Café" data-desc="Ergonomic coffee bar architecture, acoustic zoning, and contemporary urban seating layout celebrating modern coffee culture.">
-              <div class="portfolio-image-wrapper">
-                <span class="portfolio-category-badge" data-i18n="badge_commercial">Commercial</span>
-                <img src="public/assets/cafe-1.jpg" alt="Aura Specialty Coffee">
-              </div>
-              <div class="portfolio-content">
-                <h3 class="portfolio-card-title" data-i18n="port_7_title">Aura Specialty Coffee</h3>
-                <div class="portfolio-card-meta">
-                  <span style="color: var(--gold-dark); font-weight: 600;" data-i18n="port_7_outcome">2,400 sq.ft • Specialty Café</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- Commercial Item 4 -->
-            <div class="glass-card portfolio-card" data-item-key="port_8" data-category="commercial" data-outcome="2,200 sq.ft • Espresso Lounge" data-desc="Tactile brushed brass accents, fluted walnut surfaces, and intimate spatial lighting curated for a luxury dessert & coffee experience.">
-              <div class="portfolio-image-wrapper">
-                <span class="portfolio-category-badge" data-i18n="badge_commercial">Commercial</span>
-                <img src="public/assets/cafe-2.jpg" alt="Velvet Roastery & Lounge">
-              </div>
-              <div class="portfolio-content">
-                <h3 class="portfolio-card-title" data-i18n="port_8_title">Velvet Roastery & Lounge</h3>
-                <div class="portfolio-card-meta">
-                  <span style="color: var(--gold-dark); font-weight: 600;" data-i18n="port_8_outcome">2,200 sq.ft • Espresso Lounge</span>
-                </div>
-              </div>
+            <!-- Subtle Studio Inquiry Footer Band -->
+            <div class="glass-card monograph-cta">
+              <div class="eyebrow" data-i18n="portfolio_eyebrow">PORTFOLIO MONOGRAPH</div>
+              <h2 class="monograph-cta-title" data-i18n="mono_cta_heading">Commission a Bespoke Space</h2>
+              <p class="monograph-cta-text" data-i18n="mono_cta_text">
+                Interested in discussing a residential, commercial, or interior architecture commission with Ar. Alina Nazish?
+              </p>
+              <a href="#contact" data-navigate="contact" class="btn btn-primary" data-i18n="mono_cta_btn">Initiate an Inquiry</a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Lightbox Modal -->
-    <div class="lightbox-modal" id="portfolioLightbox">
-      <div class="lightbox-content">
-        <button class="lightbox-close" id="lightboxClose" aria-label="Close Lightbox">&times;</button>
-        <div class="lightbox-grid">
-          <div class="lightbox-img-wrapper">
-            <img id="lightboxImage" class="lightbox-image" src="" alt="Project Full View">
-          </div>
-          <div class="lightbox-details">
-            <span id="lightboxCategory" class="eyebrow">Residential Architecture</span>
-            <h2 id="lightboxTitle" class="lightbox-title">Project Title</h2>
-            <div class="lightbox-impact-badge">
-              <span id="lightboxOutcome">4,200 sq.ft • Spatial Planning</span>
-            </div>
-            <p id="lightboxDesc" class="lightbox-desc">
-              Detailed architectural description...
-            </p>
-            <a id="lightboxInquiryBtn" href="#contact" data-navigate="contact" class="btn btn-primary lightbox-inquiry-btn" data-i18n="lightbox_inquiry_btn">
-              Inquire About an Architectural Project
-            </a>
-          </div>
+    <!-- Full-Screen Monograph Lightbox Modal -->
+    <div class="monograph-lightbox" id="monographLightbox" role="dialog" aria-modal="true" aria-label="Portfolio sheet full view">
+      <div class="monograph-lightbox-topbar">
+        <div class="monograph-lightbox-counter" id="monoLightboxCounter">Sheet 01 / 42</div>
+        <div class="monograph-lightbox-actions">
+          <button type="button" class="monograph-lightbox-btn" id="monoLightboxZoom" aria-label="Toggle zoom">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              <line x1="11" y1="8" x2="11" y2="14"></line>
+              <line x1="8" y1="11" x2="14" y2="11"></line>
+            </svg>
+            <span id="monoLightboxZoomLabel" data-i18n="mono_zoom_in">Zoom</span>
+          </button>
+          <button type="button" class="monograph-lightbox-btn" id="monoLightboxClose" aria-label="Close full view">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+            <span data-i18n="mono_close">Close</span>
+          </button>
         </div>
       </div>
+
+      <button type="button" class="monograph-lightbox-nav prev" id="monoLightboxPrev" aria-label="Previous sheet">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+      </button>
+
+      <div class="monograph-lightbox-viewport" id="monoLightboxViewport">
+        <img class="monograph-lightbox-img" id="monoLightboxImg" src="" alt="Portfolio sheet full view" />
+      </div>
+
+      <button type="button" class="monograph-lightbox-nav next" id="monoLightboxNext" aria-label="Next sheet">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </button>
     </div>
 
     <!-- ==========================================================================

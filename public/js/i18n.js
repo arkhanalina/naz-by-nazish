@@ -92,53 +92,23 @@ const translations = {
     pricing_bulk_note: "Looking for comprehensive masterplanning, multi-unit design, or full architectural consultation?",
     pricing_bulk_link: "Connect directly with Ar. Alina Nazish to discuss your commission.",
 
-    // Portfolio
-    portfolio_eyebrow: "SELECTED WORKS",
-    portfolio_title: "Architectural & Interior Portfolio",
-    portfolio_subtitle: "Curated private residences, luxury penthouses, and bespoke commercial spaces designed across Dubai and the UAE.",
-    filter_all: "All Projects",
-    filter_residential: "1. Residential Architecture",
-    filter_commercial: "2. Commercial & Hospitality",
-    badge_residential: "Residential",
-    badge_commercial: "Commercial",
-
-    port_1_title: "The Horizon Penthouse",
-    port_1_loc: "Downtown Dubai",
-    port_1_outcome: "4,200 sq.ft • Spatial Planning",
-    port_1_desc: "Complete architectural interior restructuring, bespoke fluted millwork, and panoramic daylight framing overlooking Downtown Dubai.",
-
-    port_2_title: "Villa Seraphina",
-    port_2_loc: "Palm Jumeirah",
-    port_2_outcome: "6,800 sq.ft • Waterfront Villa",
-    port_2_desc: "Architectural interior design emphasizing organic curves, natural travertine stone, and fluid indoor-outdoor coastal living.",
-
-    port_3_title: "The Minimalist Suite",
-    port_3_loc: "Dubai Marina",
-    port_3_outcome: "2,100 sq.ft • High-Rise Living",
-    port_3_desc: "Spatial optimization and monolithic joinery creating a serene, light-filled urban sanctuary high above the marina.",
-
-    port_4_title: "The Executive Residence",
-    port_4_loc: "Emirates Hills",
-    port_4_outcome: "1,850 sq.ft • Master Suite & Study",
-    port_4_desc: "Architectural renovation featuring bespoke acoustic oak paneling, integrated desk joinery, and tailored mood lighting.",
-
-    port_5_title: "Artisan Crust Atelier",
-    port_5_outcome: "1,600 sq.ft • Artisanal Bakery",
-    port_5_desc: "Concept architecture, bespoke curved terrazzo display counters, and warm ambient illumination for an artisanal bakery.",
-
-    port_6_title: "Le Pain Doré Boulangerie",
-    port_6_outcome: "1,950 sq.ft • Gourmet Bakery",
-    port_6_desc: "Refined customer circulation, micro-cement finishes, and ergonomic display architecture showcasing handcrafted baked goods.",
-
-    port_7_title: "Aura Specialty Coffee",
-    port_7_outcome: "2,400 sq.ft • Specialty Café",
-    port_7_desc: "Ergonomic coffee bar architecture, acoustic zoning, and contemporary urban seating layout celebrating modern coffee culture.",
-
-    port_8_title: "Velvet Roastery & Lounge",
-    port_8_outcome: "2,200 sq.ft • Espresso Lounge",
-    port_8_desc: "Tactile brushed brass accents, fluted walnut surfaces, and intimate spatial lighting curated for a luxury dessert & coffee experience.",
-
-    lightbox_inquiry_btn: "Inquire About an Architectural Project",
+    // Portfolio (Monograph)
+    portfolio_eyebrow: "PORTFOLIO MONOGRAPH",
+    portfolio_title: "Architectural Portfolio",
+    portfolio_subtitle: "A curated architectural monograph showcasing commercial, hospitality, residential, and interior commissions by Ar. Alina Nazish.",
+    mono_view_scroll: "Lookbook",
+    mono_view_deck: "Page View",
+    mono_index_btn: "Index",
+    mono_index_title: "Portfolio Index — 42 Sheets",
+    mono_sheet: "Sheet",
+    mono_expand: "Inspect",
+    mono_zoom_in: "Zoom",
+    mono_zoom_out: "Reset",
+    mono_close: "Close",
+    mono_hint_deck: "Use arrow keys or swipe to turn pages • Click any sheet to zoom in",
+    mono_cta_heading: "Commission a Bespoke Space",
+    mono_cta_text: "Interested in discussing a residential, commercial, or interior architecture commission with Ar. Alina Nazish?",
+    mono_cta_btn: "Initiate an Inquiry",
 
     // FAQ
     faq_eyebrow: "PRACTICE & ENGAGEMENT",
@@ -309,53 +279,23 @@ const translations = {
     pricing_bulk_note: "هل تبحث عن استشارات معمارية شاملة أو تخطيط لمشاريع متعددة؟",
     pricing_bulk_link: "تواصل مباشرة مع المهندسة ألينا نزيش لمناقشة مشروعك.",
 
-    // Portfolio
-    portfolio_eyebrow: "أبرز الأعمال والمشاريع",
-    portfolio_title: "معرض المشاريع المعمارية والداخلية",
-    portfolio_subtitle: "مجموعة مختارة من المساكن الراقية وشقق البينتهاوس والمساحات التجارية المميزة في دبي والإمارات.",
-    filter_all: "جميع المشاريع",
-    filter_residential: "١. العمارة السكنية",
-    filter_commercial: "٢. الضيافة والتجاري",
-    badge_residential: "سكني",
-    badge_commercial: "تجاري",
-
-    port_1_title: "بينتهاوس ذا هورايزون",
-    port_1_loc: "داون تاون دبي",
-    port_1_outcome: "٤،٢٠٠ قدم² • تخطيط مكاني شامل",
-    port_1_desc: "إعادة هيكلة معمارية كاملة للمساحات الداخلية، أعمال خشبية مخصصة، وتأطير للضوء الطبيعي وإطلالات داون تاون دبي.",
-
-    port_2_title: "فيلا سيرافينا",
-    port_2_loc: "نخلة جميرا",
-    port_2_outcome: "٦،٨٠٠ قدم² • فيلا شاطئية فاخرة",
-    port_2_desc: "تصميم داخلي معماري يبرز المنحنيات العضوية، حجر الترافرتين الطبيعي، وتناغم المعيشة الشاطئية بين الداخل والخارج.",
-
-    port_3_title: "الجناح البسيط المعاصر",
-    port_3_loc: "دبي مارينا",
-    port_3_outcome: "٢،١٠٠ قدم² • سكن برجي راقي",
-    port_3_desc: "تحسين مكاني ووحدات تخزين جدارية مدمجة لخلق واحة حضرية هادئة مفعمة بالنور فوق مرسى دبي.",
-
-    port_4_title: "المقر الرئاسي الخاص",
-    port_4_loc: "إميريتس هيلز",
-    port_4_outcome: "١،٨٥٠ قدم² • جناح نوم ومكتب خاص",
-    port_4_desc: "تجديد معماري يضم كسوات خشبية صوتية من البلوط، ومكتب مدمج مدروس، وإضاءة هادئة مدروسة بعناية.",
-
-    port_5_title: "أتيليه المخبز الحرفي",
-    port_5_outcome: "١،٦٠٠ قدم² • مخبز حرفي",
-    port_5_desc: "مفهوم معماري مبتكر، كاونترات عرض منحنية من التيرازو، وإضاءة دافئة مصممة خصيصاً لمخبز حرفي.",
-
-    port_6_title: "بولانجيري لو بان دوريه",
-    port_6_outcome: "١،٩٥٠ قدم² • مخبز فرنسي راقي",
-    port_6_desc: "توزيع مدروس لحركة الزوار، تشطيبات ميكروسمنت راقية، وتصميم معماري لمنصات العرض يبرز المنتجات الطازجة.",
-
-    port_7_title: "مقهى أورا التخصصي",
-    port_7_outcome: "٢،٤٠٠ قدم² • مقهى ومحمصة",
-    port_7_desc: "تصميم معماري هندسي لبار تحضير القهوة، معالجة صوتية للمساحة، وتوزيع جلسات عصري يحتفي بثقافة القهوة.",
-
-    port_8_title: "محمصة ولاونج فيلفيت",
-    port_8_outcome: "٢،٢٠٠ قدم² • صالة قهوة راقية",
-    port_8_desc: "لمسات نحاسية ناعمة، أسطح خشب الجوز المضلع، وإضاءة حميمية مصممة لتجربة استثنائية.",
-
-    lightbox_inquiry_btn: "استفسر عن مشروع معماري جديد",
+    // Portfolio (Monograph)
+    portfolio_eyebrow: "ملف الأعمال المعمارية",
+    portfolio_title: "معرض الأعمال المعمارية",
+    portfolio_subtitle: "ملف معماري متكامل يستعرض مشاريع العمارة التجارية والضيافة والسكنية والتصميم الداخلي للمهندسة ألينا نزيش.",
+    mono_view_scroll: "عرض متصل",
+    mono_view_deck: "صفحة بصفحة",
+    mono_index_btn: "الفهرس",
+    mono_index_title: "فهرس ملف الأعمال — ٤٢ لوحة",
+    mono_sheet: "لوحة",
+    mono_expand: "تكبير",
+    mono_zoom_in: "تكبير",
+    mono_zoom_out: "إعادة الضبط",
+    mono_close: "إغلاق",
+    mono_hint_deck: "استخدم أسهم لوحة المفاتيح أو السحب للتنقل • انقر على أي لوحة للتكبير",
+    mono_cta_heading: "ابدأ مشروعك المعماري الخاص",
+    mono_cta_text: "هل ترغب في مناقشة مشروع سكني أو تجاري أو تصميم داخلي مع المهندسة ألينا نزيش؟",
+    mono_cta_btn: "أرسل استفسارك",
 
     // FAQ
     faq_eyebrow: "المنهجية والأسئلة الشائعة",
@@ -526,53 +466,23 @@ const translations = {
     pricing_bulk_note: "Интересует мастер-планирование, комплексные проекты или архитектурная консультация?",
     pricing_bulk_link: "Свяжитесь напрямую с арх. Алиной Назиш для обсуждения.",
 
-    // Portfolio
-    portfolio_eyebrow: "ИЗБРАННЫЕ РАБОТЫ",
+    // Portfolio (Monograph)
+    portfolio_eyebrow: "АРХИТЕКТУРНАЯ МОНОГРАФИЯ",
     portfolio_title: "Архитектурное портфолио",
-    portfolio_subtitle: "Коллекция реализованных жилых резиденций, видовых пентхаусов и авторских общественных пространств в Дубае и ОАЭ.",
-    filter_all: "Все проекты",
-    filter_residential: "1. Жилая архитектура",
-    filter_commercial: "2. HoReCa и коммерция",
-    badge_residential: "Жилая",
-    badge_commercial: "Коммерческая",
-
-    port_1_title: "Пентхаус The Horizon",
-    port_1_loc: "Downtown Dubai",
-    port_1_outcome: "390 м² • Реструктуризация",
-    port_1_desc: "Полная архитектурная реструктуризация пространства, кастомные столярные изделия и панорамное остекление с видом на Downtown.",
-
-    port_2_title: "Вилла Seraphina",
-    port_2_loc: "Palm Jumeirah",
-    port_2_outcome: "630 м² • Частная вилла",
-    port_2_desc: "Архитектурный интерьер с органической геометрией, натуральным травертином и бесшовной связью с побережьем.",
-
-    port_3_title: "Минималистичный сьют",
-    port_3_loc: "Dubai Marina",
-    port_3_outcome: "195 м² • Городской интерьер",
-    port_3_desc: "Оптимизация планировки и монолитная встроенная мебель, формирующие безмятежное и светлое пространство.",
-
-    port_4_title: "Резиденция Executive",
-    port_4_loc: "Emirates Hills",
-    port_4_outcome: "170 м² • Мастер-сьют и кабинет",
-    port_4_desc: "Архитектурная реновация с акустическими панелями из дуба, встроенным рабочим местом и сценариями освещения.",
-
-    port_5_title: "Крафтовая пекарня Artisan",
-    port_5_outcome: "150 м² • Общественное пространство",
-    port_5_desc: "Концептуальная архитектура, изогнутые витрины из терраццо и теплое освещение для ремесленной пекарни.",
-
-    port_6_title: "Буланжери Le Pain Doré",
-    port_6_outcome: "180 м² • HoReCa & Ритейл",
-    port_6_desc: "Продуманная логистика гостей, микроцемент и эргономичные архитектурные витрины для выпечки.",
-
-    port_7_title: "Спешелти-кофейня Aura",
-    port_7_outcome: "220 м² • Кофейня и обжарка",
-    port_7_desc: "Эргономика зоны бариста, акустическое зонирование и посадочные места в стилистике современного урбанизма.",
-
-    port_8_title: "Лаундж-кофейня Velvet",
-    port_8_outcome: "200 м² • Эспрессо-лаундж",
-    port_8_desc: "Латунные акценты, фрезерованный орех и камерный свет для премиального лаунджа и десертного бара.",
-
-    lightbox_inquiry_btn: "Обсудить аналогичный проект",
+    portfolio_subtitle: "Полная архитектурная монография коммерческих, общественных, жилых и интерьерных проектов арх. Алины Назиш.",
+    mono_view_scroll: "Лента",
+    mono_view_deck: "По страницам",
+    mono_index_btn: "Оглавление",
+    mono_index_title: "Оглавление портфолио — 42 листа",
+    mono_sheet: "Лист",
+    mono_expand: "Увеличить",
+    mono_zoom_in: "Масштаб",
+    mono_zoom_out: "Сброс",
+    mono_close: "Закрыть",
+    mono_hint_deck: "Используйте стрелки или свайп для перелистывания • Нажмите на лист для увеличения",
+    mono_cta_heading: "Обсудить ваш проект",
+    mono_cta_text: "Хотите обсудить жилой, коммерческий или интерьерный архитектурный проект с арх. Алиной Назиш?",
+    mono_cta_btn: "Отправить запрос",
 
     // FAQ
     faq_eyebrow: "ВОПРОСЫ И ПРАКТИКА",
@@ -703,6 +613,11 @@ function setLanguage(lang) {
   // Trigger dynamic title update if needed
   if (window.updateI18nTitles) {
     window.updateI18nTitles();
+  }
+
+  // Trigger portfolio monograph dynamic labels update if present
+  if (window.updateMonographLang) {
+    window.updateMonographLang(lang);
   }
 }
 
